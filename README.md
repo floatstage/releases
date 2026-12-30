@@ -1,11 +1,29 @@
 # FloatStage Releases
 
-Public release notes and download pointers for **FloatStage for macOS** (Apple silicon, macOS 14.0 or later).
+Public release notes and version archive for **FloatStage for macOS** (Apple silicon, macOS 14.0 or later).  
+**FloatStage for macOS**（Apple 芯片，macOS 14.0 及以上）的公开更新日志与版本记录。
 
-## Current Release
+## Current Release / 当前版本
 
-- **Version**: `v0.3.0` (Closed Beta)
-- **Download & Beta Invitations**: [floatstage.com/download](https://floatstage.com/download)
-- **Update Feed**: [floatstage.com/version.json](https://floatstage.com/version.json)
+- **Version / 版本**: `v0.3.0` (Closed Beta / 封闭内测)
+- **Download & Beta Invitations / 下载与内测申请**: [floatstage.com/download](https://floatstage.com/download)
+- **Update Feed / 版本检查接口**: [floatstage.com/version.json](https://floatstage.com/version.json)
 
-Closed beta invitations are sent in batches from `support@floatstage.com`.
+## Distribution Note (Closed Beta) / 内测期分发说明
+
+During Closed Beta, this repository publishes **release notes only** and does not host `.dmg` installer binaries. Beta builds and invitations are distributed in batches via [floatstage.com/download](https://floatstage.com/download) and `support@floatstage.com`. Public `.dmg` installers and SHA-256 checksums will be published here starting with the notarized public beta.
+
+封闭内测期间，本仓库**仅发布版本更新日志，不上传 `.dmg` 安装包**。内测安装包与邀请码通过 [floatstage.com/download](https://floatstage.com/download) 及 `support@floatstage.com` 分批发放；待公测版本完成 Apple 公证后，将在此同步提供 `.dmg` 安装包与 SHA-256 校验值。
+
+## Changelog / 更新日志
+
+### `v0.3.0` — Closed Beta / 封闭内测
+
+- Multi-display and curved spatial workspace for macOS and USB-C AR glasses.  
+  面向 macOS 与 USB-C AR 眼镜的空间多屏与曲面工作台。
+- One-click Privacy Mode with disconnect protection.  
+  一键隐私模式与拔镜断连保护。
+- 3DoF head-tracking support (RayNeo) with recenter and spatial zoom controls.  
+  支持 3DoF 头部追踪（RayNeo），提供画面回正与空间缩放控制。
+- Built-in update checker (`version.json`), offline Pioneer license activation, and bilingual English/Chinese interface.  
+  内置轻量检查更新（`version.json`）、离线先行者许可证激活及中英双语界面。
