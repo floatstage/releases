@@ -19,26 +19,18 @@ During Closed Beta, this repository publishes **release notes and installer chec
 
 ## Changelog / 更新日志
 
-### `v0.3.0` — Closed Beta / 封闭内测
+### `v0.3.0` — Beta / 测试版
 
-- Multi-display and curved spatial workspace for macOS and USB-C AR glasses.  
-  面向 macOS 与 USB-C AR 眼镜的空间多屏与曲面工作台。
-- One-click Privacy Mode with disconnect protection.  
-  一键隐私模式与拔镜断连保护。
-- 3DoF head-tracking support (RayNeo) with recenter and spatial zoom controls.  
-  支持 3DoF 头部追踪（RayNeo），提供画面回正与空间缩放控制。
-- Built-in update checker (`version.json`), offline Pioneer license activation, and bilingual English/Chinese interface.  
-  内置轻量检查更新（`version.json`）、离线先行者许可证激活及中英双语界面。
+#### English
 
-#### 2027-01-01 Closed Beta fixes / 元旦封板修复
+- Multi-display and curved spatial workspace for macOS and USB-C AR glasses.
+- One-click Privacy Mode with disconnect protection.
+- 3DoF head-tracking with recenter and spatial zoom controls (tested with RayNeo GT; other models pending adaptation).
+- Built-in update checker (`version.json`), offline Pioneer license activation, and bilingual English/Chinese interface.
 
-- Fixed recording startup for multi-display and ultrawide curved workspaces.<br>
-  修复多屏及超宽曲面工作台录屏的首帧超时。
-- Improved display recovery when using the quit shortcut with Privacy Mode enabled.<br>
-  改善隐私模式下通过快捷键退出时的屏幕恢复。
-- Fixed window rescue while the glasses are connected.<br>
-  修复眼镜连接时收回全部窗口失效的问题。
-- Improved shake-to-recall for the cursor across displays.<br>
-  改善跨屏晃动召回鼠标。
-- Improved update messaging in About and clarified the spatial zoom instructions in Quick Start.<br>
-  优化关于页的更新提示和快速上手中的空间缩放说明。
+#### 中文
+
+- 面向 macOS 与 USB-C AR 眼镜的空间多屏与曲面工作台。
+- 一键隐私模式与拔镜断连保护。
+- 支持 3DoF 头部追踪，提供画面回正与空间缩放控制（RayNeo GT 已通过真机验证，其他型号候补适配）。
+- 内置轻量检查更新（`version.json`）、离线先行者许可证激活及中英文双语界面。
