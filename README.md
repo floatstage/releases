@@ -2,16 +2,31 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Public releases, installers (`.dmg`), SHA-256 checksums, and changelogs for **FloatStage for macOS** (Apple silicon, macOS 14.0 or later).
+Official public releases, `.dmg` installers, SHA-256 checksums, and release notes for **FloatStage for macOS** (Apple silicon, macOS 14.0 or later).
 
-## Latest Release
+## Quick Links
 
-- **Version**: [`v0.4.0` — Public Beta](https://github.com/floatstage/releases/releases/latest)
-- **Download**: [FloatStage-v0.4.0.dmg](https://github.com/floatstage/releases/releases/download/v0.4.0/FloatStage-v0.4.0.dmg) · [floatstage.com/download](https://floatstage.com/download)
-- **SHA-256**: `d34af97763eff0e2d18504ab3548bdb37282d8d13c91d59ce53711c905fffc5f`
-- **Update Feed**: [floatstage.com/version.json](https://floatstage.com/version.json)
+- **Latest Release**: [Download Latest on GitHub](https://github.com/floatstage/releases/releases/latest) · [floatstage.com/download](https://floatstage.com/download)
+- **All Releases & Changelogs**: [Browse All Releases](https://github.com/floatstage/releases/releases)
+- **Hardware Support & Drivers**: [github.com/floatstage/drivers](https://github.com/floatstage/drivers)
+- **Feedback & Bug Reports**: [floatstage.com/feedback](https://floatstage.com/feedback)
 
-## Release History
+## Installation & First Launch
 
-- **[`v0.4.0` (Latest — Public Beta)](https://github.com/floatstage/releases/releases/tag/v0.4.0)**: Open public beta (no activation code required), universal 0DoF display support (“Set as AR Glasses”), two-step Read Device Info adaptation flow, local `.json` profile import ([floatstage/drivers](https://github.com/floatstage/drivers)), dual-layer glasses HUD, dynamic Brightness / Glasses Brightness capsule, unified 80% Pin rule, and macOS HIG polish.
-- **[`v0.3.0` (Pre-release — Early Closed Beta Archive)](https://github.com/floatstage/releases/releases/tag/v0.3.0)**: Historical closed-beta archive requiring a closed-beta license key. New users should download `v0.4.0` or later.
+1. Open [Latest Release](https://github.com/floatstage/releases/releases/latest) and download the `.dmg` installer.
+2. Drag `FloatStage.app` into your **Applications** folder.
+3. For self-signed beta builds, right-click `FloatStage.app` and choose **Open**. If macOS blocks the launch, open **System Settings > Privacy & Security** and click **Open Anyway**.
+4. Before connecting your AR glasses for the first time, turn off built-in 3DoF hover, stabilization, or follow modes on the glasses so they do not conflict with FloatStage.
+
+## Verify Checksum (Optional)
+
+Download both the `.dmg` and its matching `.dmg.sha256` file into the same folder, then run:
+
+```sh
+shasum -a 256 -c FloatStage-*.dmg.sha256
+```
+
+## Requirements
+
+- Mac with Apple silicon (M1 or later)
+- macOS 14.0 or later
